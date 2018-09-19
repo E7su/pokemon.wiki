@@ -1,5 +1,9 @@
 # Welcome to the pokemon wiki!
 ```
+import pokemon
+pokemon.poketball()
+```
+```
 python3 -c "from pokemon import growlithe as gr; print(gr) "
 ```
 ![](https://pp.vk.me/c615817/v615817355/1bb8a/lQih8ei588c.jpg)
